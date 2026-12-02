@@ -9,7 +9,7 @@
     "less": "^4.1.2",
     "react": "^18.1.0",
     "react-dom": "^18.1.0",
-    "react-router-dom": "^7.0.0",
+    "react-router-dom": "^7.18.7",
     "xlsx": "^0.18.5",
     "zustand": "^5.0.11"
   },
@@ -18,8 +18,8 @@
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react": "^5.0.0",
     "typescript": "^5.0.0",
-    "vite": "^7.0.0",
-    "vitest": "^4.1.12"
+    "vite": "^7.3.7",
+    "vitest": "^4.1.11"
   },
   "scripts": {
     "dev": "vite",
